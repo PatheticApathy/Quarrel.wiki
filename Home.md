@@ -1,3 +1,5 @@
+# Welcome
+
 Welcome to the Quarrel wiki!
 
 This is the wiki docs for Quarrel; Essentially Twitter with arguments.
