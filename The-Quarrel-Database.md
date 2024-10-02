@@ -29,4 +29,4 @@ hit the + in at the top and run Dbscript.sql and then data_script.sql
 ## Database structure
 The structure of the database is user-centric. Almost all actions can be traced back to the user in some way.
 
-![Database model appears her](https://app.diagrams.net/#G1nIr5WLCF9qQl756bREvGKiOwD9x3DWgt#%7B%22pageId%22%3A%22Znh-GLVgaicb2BOs6dKF%22%7D)
+![Quarreldb model](https://github.com/user-attachments/assets/e4f9e415-90b4-4323-ab67-672fd8218612)
