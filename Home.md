@@ -1,5 +1,8 @@
 Welcome to the Quarrel wiki!
 
-Table of Contents:
+This is the wiki docs for Quarrel; Essentially Twitter with arguments.
 
+
+
+## Table of Contents:
 - [Quarrel Database](https://github.com/PatheticApathy/Quarrel/wiki/The-Quarrel-Database)
