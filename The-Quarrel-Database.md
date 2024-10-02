@@ -22,7 +22,7 @@ They are supposed to be interchangeable.
 
 ## Windows
 
-Install mysql workbench or whatever gui you prefer
+Install mysql workbench or whatever GUI you prefer
 
 hit the + in at the top and run Dbscript.sql and then data_script.sql
 
@@ -30,3 +30,20 @@ hit the + in at the top and run Dbscript.sql and then data_script.sql
 The structure of the database is user-centric. Almost all actions can be traced back to the user in some way.
 
 ![Quarreldb model](https://github.com/user-attachments/assets/e4f9e415-90b4-4323-ab67-672fd8218612)
+
+## Tables
+Brief overview of all current tables
+Most tables are are self explanatory form the model
+
+- Users: Has all information related to user logins
+- Follows: Represents influnecer-follower relationship
+- Arguments: User generated arguments
+- Post: User generated post
+- Replies: User generated replies
+- Replies_argument: relates args to their replies
+- Replies_post: relates post to their replies
+- Arg_Tags: relationship between the argument and the user generated tags they mark their argument with
+- Post_Tags: relationship between the post and the user generated tags they mark their post with
+- Categories: Categories are maintained by the company and manually assigned to different tags
+
+
