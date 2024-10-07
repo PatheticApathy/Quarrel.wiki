@@ -8,6 +8,8 @@ This doc:
 The database scripts provided work for MySQL, but I used MariaDB. 
 They are supposed to be interchangeable.
 
+Just make sure to install one
+
 ## Linux
  Initialize database and create user that will be controlled by the API
 `sudo mariadb < Dbscript.sql`
@@ -24,7 +26,7 @@ They are supposed to be interchangeable.
 
 Install mysql workbench or whatever GUI you prefer
 
-hit the + in at the top and run Dbscript.sql and then data_script.sql
+import the script and  run Dbscript.sql and then data_script.sql
 
 ## Database structure
 The structure of the database is user-centric. Almost all actions can be traced back to the user in some way.
