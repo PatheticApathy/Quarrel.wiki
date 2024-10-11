@@ -1,0 +1,1 @@
+This page is called when the website is first requested. There is general information about the site and once the site is complete, there will be images displaying things that you can do as a user. At the bottom of the page, there is a button that routes the user to the Log-in/Sign-up page.
