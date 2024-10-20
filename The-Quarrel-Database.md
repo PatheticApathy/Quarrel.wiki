@@ -10,7 +10,7 @@ They are supposed to be interchangeable.
 
 Just make sure to install one
 
-## Linux
+### Linux
  Initialize database and create user that will be controlled by the API
 `sudo mariadb < Dbscript.sql`
 
@@ -22,7 +22,7 @@ Just make sure to install one
 
   QuarrelDB is the name of the database
 
-## Windows
+### Windows
 
 Install mysql workbench or whatever GUI you prefer
 
