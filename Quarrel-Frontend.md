@@ -23,3 +23,9 @@ The login/signup screen uses the Web-storage API to store the user's session-id 
 
 > WARNING!:
 > The user's session-id is their user-id. This is a security risk and will be changed at a later date
+
+# Navigation Bar
+
+## Overview
+
+The Navigation Bar is shown to the left of the webpage on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, about, messages, and profile pages.
