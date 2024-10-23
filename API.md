@@ -50,11 +50,44 @@ Example:
     export * from './user';
 
 ### user.ts
-This file exports all the routes from the following files for use in the rest of the folders.
+This file defines the user-related routes, including signup, login, and user retrieval by ID. It handles incoming HTTP requests and directs them to the appropriate handler.
 
-Example:
+The main function
 
-    export * from './user';
+    export function user_routes(req: IncomingMessage, res: ServerResponse, route: Array<string>, sql: Pool): void
+
+req: The incoming HTTP request.
+
+res: The HTTP response that will be returned.
+
+route: Array representing the URL path, split by /.
+
+sql: MySQL database connection pool for executing SQL queries.
+
+/user/signup
+
+Handles user signup. It receives the user data, hashes the password, and then calls the handler to add the user to the database.
+The request body is parsed using stringify_body.
+The password is hashed using bcrypt and a pre-defined salt.
+The add_user_handler is called to insert the user data into the MySQL database.
+
+/user/login
+
+Handles user login by checking the provided credentials.
+The request body is parsed using stringify_body.
+The provided password is hashed using bcrypt with the same salt.
+The post_login_request_handler is called to verify the user credentials in the database.
+
+/user/find/:id
+
+Retrieves a user by their ID.
+The ID is extracted from the URL route.
+The get_id_handler is called to fetch the user from the MySQL database by ID.
+
+Error Handling
+
+For all POST routes, if there’s an error parsing the request body, the server responds with a 500 error and a message indicating the issue.
+If the user navigates to an unsupported or invalid route, a 404 error is returned.
 
 ## handlers
 The handlers folder contains functions that process incoming requests to send them to the appropriate SQL function.
@@ -66,12 +99,8 @@ Example:
 
     export * from './user';
 
-### user.ts
-This file exports all the routes from the following files for use in the rest of the folders.
+### users.ts
 
-Example:
-
-    export * from './user';
 
 ## sql
 The sql folder contains functions that perform SQL queries or scripts to interact with the database.
@@ -84,8 +113,3 @@ Example:
     export * from './user';
 
 ### user.ts
-This file exports all the routes from the following files for use in the rest of the folders.
-
-Example:
-
-    export * from './user';
