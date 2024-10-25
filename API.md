@@ -89,6 +89,10 @@ Error Handling
 For all POST routes, if there’s an error parsing the request body, the server responds with a 500 error and a message indicating the issue.
 If the user navigates to an unsupported or invalid route, a 404 error is returned.
 
+### post.ts
+
+### vote.ts
+
 ## handlers
 The handlers folder contains functions that process incoming requests to send them to the appropriate SQL function.
 
@@ -102,6 +106,15 @@ Example:
 ### users.ts
 
 
+
+### post.ts
+
+
+
+### vote.ts
+
+
+
 ## sql
 The sql folder contains functions that perform SQL queries or scripts to interact with the database.
 
@@ -113,3 +126,13 @@ Example:
     export * from './user';
 
 ### user.ts
+
+
+
+### post.ts
+
+
+
+### vote.ts
+
+
