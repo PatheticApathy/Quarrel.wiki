@@ -14,16 +14,8 @@ This file contains a helper function to parse the body of incoming requests.
 ## models.d.ts
 This file contains the schema or data models that map to the MySQL tables in the database.
 
-## routes
-The routes folder defines the API routes and connects them to the appropriate handler functions.
-
-### routes.ts
-This file exports all the routes from the following files for use in the rest of the folders.
-
-### user.ts
-This file defines the user-related routes.
-
-The main function takes in the route and directs to one of the following cases:
+## user
+The main routes used for users:
 
 /user/signup
 
@@ -56,10 +48,8 @@ Error Handling
 For all POST routes, if there’s an error parsing the request body, the server responds with a 500 error and a message indicating the issue.
 If the user navigates to an unsupported or invalid route, a 404 error is returned.
 
-### post.ts
-This file defines the post, arguments, and reply related routes.
-
-The main function takes in the route and directs to one of the following cases:
+## post
+The main routes used for posts, arguments, and replies:
 
 /post/batch
 
@@ -99,10 +89,8 @@ Request method: GET
 
 Request method: POST
 
-### vote.ts
-This file defines the vote related routes.
-
-The main function takes in the route and directs to one of the following cases:
+## vote
+The main routes used for votes:
 
 /vote/:id
 
@@ -111,39 +99,4 @@ Request method: GET
 /vote
 
 Request method: POST
-
-## handlers
-The handlers folder contains functions that process incoming requests to send them to the appropriate SQL function.
-
-### handlers.ts
-This file exports all the handlers from the following files for use in the rest of the folders.
-
-### users.ts
-
-
-
-### post.ts
-
-
-
-### vote.ts
-
-
-
-## sql
-The sql folder contains functions that perform SQL queries or scripts to interact with the database.
-
-### sql.ts
-This file exports all the sql functions from the following files for use in the rest of the folders.
-
-### user.ts
-
-
-
-### post.ts
-
-
-
-### vote.ts
-
 
