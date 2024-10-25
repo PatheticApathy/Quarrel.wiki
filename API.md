@@ -52,17 +52,7 @@ Example:
 ### user.ts
 This file defines the user-related routes, including signup, login, and user retrieval by ID. It handles incoming HTTP requests and directs them to the appropriate handler.
 
-The main function
-
-    export function user_routes(req: IncomingMessage, res: ServerResponse, route: Array<string>, sql: Pool): void
-
-req: The incoming HTTP request.
-
-res: The HTTP response that will be returned.
-
-route: Array representing the URL path, split by /.
-
-sql: MySQL database connection pool for executing SQL queries.
+The main function takes in the route and directs to one of the following:
 
 /user/signup
 
