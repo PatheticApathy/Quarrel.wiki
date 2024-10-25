@@ -29,3 +29,9 @@ The login/signup screen uses the Web-storage API to store the user's session-id 
 ## Overview
 
 The Navigation Bar is shown to the left of the webpage on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, about, messages, and profile pages.
+
+# Right Side Section
+
+## Overview
+
+The right side section is shown to the right of the home page. It contains a search bar to search for users and topics, a box that contains suggested trending topics, and a box that contains suggested users to follow.
