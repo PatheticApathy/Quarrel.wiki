@@ -35,3 +35,9 @@ The Navigation Bar is shown to the left of the webpage on a variety of different
 ## Overview
 
 The right side section is shown to the right of the home page. It contains a search bar to search for users and topics, a box that contains suggested trending topics, and a box that contains suggested users to follow.
+
+# Home Page
+
+## Overview
+
+The Home Page displays the feed in which posts appear. The posts are sourced from the database and displayed iteratively. The posts contain a message, and can contain an image, but do not have to. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post.
