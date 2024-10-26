@@ -39,64 +39,81 @@ The post_login_request_handler is called to verify the user credentials in the d
 
 Request method: GET
 
-Retrieves a user by their ID.
-The ID is extracted from the URL route.
-The get_id_handler is called to fetch the user from the MySQL database by ID.
-
-Error Handling
-
-For all POST routes, if there’s an error parsing the request body, the server responds with a 500 error and a message indicating the issue.
-If the user navigates to an unsupported or invalid route, a 404 error is returned.
+The UID is extracted from the URL route.
+The get_id_handler is called to fetch the user from the MySQL database by UID.
 
 ## post
 The main routes used for posts, arguments, and replies:
 
-/post/batch
+post/post/batch
 
 Request method: GET
 
 The string 'batch' is extracted from the URL route.
-The get_random_posts_handler is called to fetch the random posts from the MySQL database by ID.
+The get_random_posts_handler is called to fetch random posts from the MySQL database by PID.
 
-/post/:id
+post/post/:id
 
 Request method: GET
 
-The ID is extracted from the URL route.
-The get_post_handler is called to fetch the post from the MySQL database by ID.
+The PID is extracted from the URL route.
+The get_post_handler is called to fetch the post from the MySQL database by PID.
 
-/post
+post/post
 
 Request method: POST
 
-/args/batch
+The request body is parsed using stringify_body. 
+The parsed object is passed to the post_handler to handle the creation of a new post.
+
+post/args/batch
 
 Request method: GET
 
-/args/:id
+The string 'batch' is extracted from the URL route.
+The get_random_args_handler is called to fetch random arguments from the MySQL database by AID.
+
+post/args/:id
 
 Request method: GET
 
-/args
+The AID is extracted from the URL route.
+The get_arg_handler is called to fetch an argument from the MySQL database by AID.
+
+post/args
 
 Request method: POST
 
-/replies/:id
+The request body is parsed using stringify_body. 
+The parsed object is passed to the argument_handler to handle the creation of a new argument.
+
+post/replies/:id
 
 Request method: GET
 
-/replies
+The RID is extracted from the URL route.
+The get_reply_handler is called to fetch a reply from the MySQL database by RID.
+
+post/replies
 
 Request method: POST
+
+The request body is parsed using stringify_body.
+The parsed object is passed to the reply_handler to handle the creation of a new reply.
 
 ## vote
 The main routes used for votes:
 
-/vote/:id
+vote/vote/:id
 
 Request method: GET
 
-/vote
+The AID is extracted from the URL route.
+The get_vote_handler is called to fetch the votes associated with the corresponding argument from the MySQL database by AID.
+
+vote/vote
 
 Request method: POST
 
+The request body is parsed using stringify_body. 
+The parsed object is passed to the vote_handler to handle the ability to vote on an argument.
