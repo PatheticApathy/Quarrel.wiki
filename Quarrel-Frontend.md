@@ -26,7 +26,7 @@ The login/signup screen uses the Web-storage API to store the user's session-id 
 
 ## Overview
 
-The Navigation Bar is shown to the left of the Web-page on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, about, messages, and profile pages.
+The Navigation Bar is shown to the left of the Web-page on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, create, messages, and profile pages.
 
 # Right Side Section
 
