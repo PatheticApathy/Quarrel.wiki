@@ -28,7 +28,7 @@ The login/signup screen uses the Web-storage API to store the user's session-id 
 
 ## Overview
 
-The Navigation Bar is shown to the left of the webpage on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, about, messages, and profile pages.
+The Navigation Bar is shown to the left of the Web-page on a variety of different pages, notably the home and explore pages. It is used to navigate between pages such as the home, explore, about, messages, and profile pages.
 
 # Right Side Section
 
@@ -40,4 +40,10 @@ The right side section is shown to the right of the home page. It contains a sea
 
 ## Overview
 
-The Home Page displays the feed in which posts appear. The posts are sourced from the database and displayed iteratively. The posts contain a message, and can contain an image, but do not have to. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post.
+The Home Page displays the feed in which posts appear. The posts are sourced from the database and displayed iterativly. The posts contain a message, and can contain an image, but do not have to. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post.
+
+# Welcome Page
+
+## Overview
+
+This page is called when the website is first requested. There is general information about the site and once the site is complete, there will be images displaying things that you can do as a user. At the bottom of the page, there is a button that routes the user to the Log-in/Sign-up page.
