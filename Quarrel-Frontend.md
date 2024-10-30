@@ -38,7 +38,7 @@ The right side section is shown to the right of the home page. It contains a sea
 
 ## Overview
 
-The Home Page displays the feed in which posts appear. The posts are fetched form the API and displayed randomly. The posts contain a message and may optionally contain an image. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post.
+The Home Page displays the feed in which posts appear. The posts are fetched form the API and displayed randomly. The posts contain a message and may optionally contain an image. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post. Only a max of 10 post are fetched at a time.
 
 # Welcome Page
 
@@ -50,4 +50,4 @@ This page is called when the website is first requested. There is general inform
 
 ## Overview
 
-Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post and arguments is the comment and the hyperlink(optional) are filled out and then the user is brought back to the home-screen.
+Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post and arguments is the comment and the hyperlink(optional). Once these are filled out, the user is brought back to the home-screen and can see their post(if it is randomly selected).
