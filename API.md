@@ -50,7 +50,7 @@ post/post/batch
 Request method: GET
 
 The string 'batch' is extracted from the URL route.
-The get_random_posts_handler is called to fetch random posts from the MySQL database by PID.
+The get_random_posts_handler is called to fetch 10 random posts from the MySQL database by PID.
 
 post/post/:id
 
@@ -71,7 +71,7 @@ post/args/batch
 Request method: GET
 
 The string 'batch' is extracted from the URL route.
-The get_random_args_handler is called to fetch random arguments from the MySQL database by AID.
+The get_random_args_handler is called to 10 fetch random arguments from the MySQL database by AID.
 
 post/args/:id
 
