@@ -57,3 +57,15 @@ Users can generate a post or argument that is then sent to the API. The atomic e
 ##  Overview
 
 The profile page can be accessed via the navbar. Once the user has navigated to the profile page, they will be able to see the information they are logged in with. If they have followers, that number will be displayed on the followers button. Their user name and bio if it has been specified will display above that. There is also space for a profile picture and background image. The default for these is an image of Dr. Bowman. There are three buttons on this page. One accesses the edit profile page, one accesses a list of people that you are following and one accesses a list of your followers.
+
+# Edit Profile Page
+
+## Overview
+
+The edit profile page allows the user to change aspects of their profile that will be visible to both them and other users. They will be able add hyperlinks to images that they would like to represent their profile and background pictures by clicking on the upload images in the position of where the profile and background images would go. They may also fill out the fields (name and or bio) to alter their name and bio. Once they are satisfied with their changes, they may click save to save these changes to the database and return to the profile page. If they would not like to save their changes, then they can simply click "back" and they will return to the profile page without completing any changes. 
+
+# followers/following
+
+## Overview
+
+The followers and following pages display a list of all of the other users that the user logged in is either following or has following them. The items in this list will be able to be clicked on which will navigate the user to their friend's profile page. Once they are finished, they can click the back button to return to their profile page. 
