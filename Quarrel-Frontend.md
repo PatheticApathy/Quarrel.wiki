@@ -32,7 +32,15 @@ The Navigation Bar is shown to the left of the Web-page on a variety of differen
 
 ## Overview
 
-The right side section is shown to the right of the home page. It contains a search bar to search for users and topics, a box that contains suggested trending topics, and a box that contains suggested users to follow.
+The right side section is shown to the right of the home page. It contains a search bar to search for users, a box that contains suggested trending topics, and a box that contains suggested users to follow.
+
+## Search Bar
+
+The Search Bar allows for the user to input a string to search for users. When the search button is clicked, the search bar redirects to a search page that displays users based off what was typed in the search box. Clicking on one of the displayed users brings the current user to that displayed user's profile page.
+
+## Follow Suggestion Box
+
+The Follow Suggestion box suggests 3 random users for the current user to follow. It shows the suggested users' profile pictures and usernames. Clicking on a suggested user brings the current user to the suggested suer's profile page.
 
 # Home Page
 
