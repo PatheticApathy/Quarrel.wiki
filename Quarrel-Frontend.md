@@ -54,13 +54,12 @@ This page is called when the website is first requested. There is general inform
 
 ## Overview
 
-Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post and arguments is the comment and the hyperlink(optional). Once these are filled out, the user is brought back to the home-screen and can see their post(if it is randomly selected). If the user selects argument, then they can enter each of the teams into the fields and click submit. 
-
+Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post are the comment and the hyperlink(optional). If the user selects argument, then they can enter each of the teams into the fields and click submit. Once these are filled out, the user is brought back to the home-screen and can see their post/arg(if it is randomly selected). 
 # Reply Page
 
 ## Overview
 
-When the user selects reply or argue in one of the posts or arguments in their feed, they are redirected to this page. They can fill out the text box with their reply and click submit, their reply will appear at the bottom of the page. If they are replying to a post, then their reply will show up as either blue or red. If they are replying to an argument, they can select which team they are on and their reply will show up in that color. 
+When the user selects reply or argument in one of the posts or arguments in their feed, they are redirected to this page. They can fill out the text box with their reply and click submit, their reply will appear at the bottom of the page. Replies to post show up as either blue or red. If they are replying to an argument, they can select which team they are on and their reply will show up in that color. 
 
 # Profile Page
 
