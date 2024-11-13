@@ -76,4 +76,4 @@ The edit profile page allows the user to change aspects of their profile that wi
 
 ## Overview
 
-The followers and following pages display a list of all of the other users that the user logged in is either following or has following them. The items in this list will be able to be clicked on which will navigate the user to their friend's profile page. Once they are finished, they can click the back button to return to their profile page. 
+The followers and following pages display a list of all of the other users that the user logged in is either following or has following them. The items in this list will be able to be clicked on which will navigate the user to their friend's profile page. Once they are finished, they can click the back button to return to their profile page. There is also a search bar at the top of the page so that the user can search through their followers. 
