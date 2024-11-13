@@ -1,9 +1,5 @@
 The front-end of Quarrel was made using the vue framework. This allows us to create a tree like structure for our page components. The components are called vue's.
 
-
-
-
-
 # Signup and Login pages
 
 ## Overview
@@ -46,7 +42,7 @@ The Follow Suggestion box suggests 3 random users for the current user to follow
 
 ## Overview
 
-The Home Page displays the feed in which posts appear. The posts are fetched form the API and displayed randomly. The posts contain a message and may optionally contain an image. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post. Only a max of 10 post are fetched at a time.
+The Home Page displays the feed in which posts appear. The posts are fetched form the API and displayed randomly. The posts contain a message and may optionally contain an image. Other information such as the amount of likes, views, and replies a post is displayed at the bottom of the post. Only a max of 10 post are fetched at a time. After the posts a random batch of arguments are displayed on the page, the user can click on the argue button to navigate to the argue page or click on one of the vote buttons to vote in an argument. 
 
 # Welcome Page
 
@@ -58,7 +54,13 @@ This page is called when the website is first requested. There is general inform
 
 ## Overview
 
-Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post and arguments is the comment and the hyperlink(optional). Once these are filled out, the user is brought back to the home-screen and can see their post(if it is randomly selected).
+Users can generate a post or argument that is then sent to the API. The atomic elements that exist in post and arguments is the comment and the hyperlink(optional). Once these are filled out, the user is brought back to the home-screen and can see their post(if it is randomly selected). If the user selects argument, then they can enter each of the teams into the fields and click submit. 
+
+# Reply Page
+
+## Overview
+
+When the user selects reply or argue in one of the posts or arguments in their feed, they are redirected to this page. They can fill out the text box with their reply and click submit, their reply will appear at the bottom of the page. If they are replying to a post, then their reply will show up as either blue or red. If they are replying to an argument, they can select which team they are on and their reply will show up in that color. 
 
 # Profile Page
 
